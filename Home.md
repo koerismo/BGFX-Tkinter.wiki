@@ -16,7 +16,7 @@ A series of example programs can be found [here](https://github.com/koerismo/BGF
 
 ------------
 # Classes
-A list of the classes included with BGFX.
+A list of the classes included with BGFX. (UNFINISHED!)
 
 ## Window
 Represents a tkinter window, used as the base of the GUI.
