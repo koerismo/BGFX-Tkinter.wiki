@@ -1,4 +1,4 @@
-# Tkinter BGFX Wiki
+# Installation
 
 BGFX can be installed as a pip package through the following command
 ```cmd
@@ -10,6 +10,13 @@ python3 -m pip uninstall bgfx
 ```
 
 ------------
+
+# Examples
+A series of example programs can be found [here](https://github.com/koerismo/BGFX-Tkinter/tree/main/examples).
+
+------------
+# Classes
+A list of the classes included with BGFX.
 
 ## Window
 Represents a tkinter window, used as the base of the GUI.
